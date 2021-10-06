@@ -1,6 +1,6 @@
 # Basis Calendar
 
-![Image of Yaktocat](preview.jpg)
+![Image of Yaktocat](wiki/img/preview.jpg)
 
 ### Features
 
