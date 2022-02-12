@@ -20,7 +20,7 @@
 - [datePicker fa with second Culture (en) input](../blob/main/wwwroot/datePicker/datePickerFaCultureWithEnCultureWithInput.html) 
 - [datePicker En](../blob/main/wwwroot/datePicker/datePickerEnCulture.html)
 - [datePickerFa with input](../blob/main/wwwroot/datePicker/datePickerEnCultureWithInput.html)
-- zero config(../blob/main/wwwroot/datePicker/zeroConfig.html)
+- [zero config](../blob/main/wwwroot/datePicker/zeroConfig.html)
 
 # Getting started
 
