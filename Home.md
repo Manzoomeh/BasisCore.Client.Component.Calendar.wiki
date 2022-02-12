@@ -29,20 +29,21 @@
 Add last version of BasisCore client library to your project
 
 ```html
-<script src="https://cdn.basiscore.net/_js/basiscore-2.2.1.min.js"></script>
+<script src="https://cdn.basiscore.net/_js/basiscore-2.4.16.min.js"></script>
 ```
 
 ```javascript
 const host = {
   repositories: {
     "bc.calendar": "/basiscore.calendar.component.js",
+    "bc.datepicker": "/basiscore.datepicker.component.js"
   },
 };
 ```
 
 ### Usage
 
-Here's an example of basic usage:
+Here's an example of basic usage of Calendar:
 
 ```html
 <Basis
