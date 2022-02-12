@@ -15,12 +15,12 @@
 
 # samples
 - [DatePicker Fa](../blob/main/wwwroot/datePicker/datePickerFaCulture.html) 
-- datePickerFa with input
-- datePicker fa with second Culture (en)
-- datePicker fa with second Culture (en) input
-- datePicker En
-- datePickerFa with input
-- zero config
+- [datePickerFa with input](../blob/main/wwwroot/datePicker/datePickerFaCultureWithInput.html) 
+- [datePicker fa with second Culture (en)](../blob/main/wwwroot/datePicker/datePickerFaCultureWithEnCulture.html) 
+- [datePicker fa with second Culture (en) input](../blob/main/wwwroot/datePicker/datePickerFaCultureWithEnCultureWithInput.html) 
+- [datePicker En](../blob/main/wwwroot/datePicker/datePickerEnCulture.html)
+- [datePickerFa with input](../blob/main/wwwroot/datePicker/datePickerEnCultureWithInput.html)
+- zero config(../blob/main/wwwroot/datePicker/zeroConfig.html)
 
 # Getting started
 
