@@ -13,6 +13,15 @@
 - Support define different templates for your calendar
 - Support select date range
 
+# samples
+- [DatePicker Fa](datepicker/datePickerFaCulture.html) 
+- datePickerFa with input
+- datePicker fa with second Culture (en)
+- datePicker fa with second Culture (en) input
+- datePicker En
+- datePickerFa with input
+- zero config
+
 # Getting started
 
 ### installation
