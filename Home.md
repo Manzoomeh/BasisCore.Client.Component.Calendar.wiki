@@ -14,7 +14,7 @@
 - Support select date range
 
 # samples
-- [DatePicker Fa](/blob/main/wwwroot/datePicker/datePickerFaCulture.html) 
+- [DatePicker Fa](../blob/main/wwwroot/datePicker/datePickerFaCulture.html) 
 - datePickerFa with input
 - datePicker fa with second Culture (en)
 - datePicker fa with second Culture (en) input
