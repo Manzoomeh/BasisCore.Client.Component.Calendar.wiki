@@ -1,6 +1,6 @@
 # Basis Calendar
 
-![Image of Yaktocat](wiki/img/wiki-datepicker.jpg)
+![Image of Yaktocat](img/wiki-datepicker.jpg)
 
 ### Features
 
