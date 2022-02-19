@@ -1,17 +1,15 @@
 # Basis Calendar
 
-![Image of Yaktocat](wiki/img/preview.jpg)
+![Image of Yaktocat](wiki/img/wiki-datepicker.jpg)
 
 ### Features
 
-- Support for various suppliers
-- Support persian calendar and gregorian calendar
+- Support Jalali and Gregorian calendar
 - Support for various languages (Farsi , English)
-- Add or edit Note and Tasks for a day
-- Support share Notes with Other members of the Trustlogin
-- Support add reminder for a Note
-- Support define different templates for your calendar
+- Support define different Style for your calendar
 - Support select date range
+- Support switch between Jalali and Gregorian
+- Show All Months and Years for filter by users
 
 # samples
 - [DatePicker Fa](../blob/main/wwwroot/datePicker/datePickerFaCulture.html) 
@@ -21,6 +19,7 @@
 - [datePicker En](../blob/main/wwwroot/datePicker/datePickerEnCulture.html)
 - [datePickerFa with input](../blob/main/wwwroot/datePicker/datePickerEnCultureWithInput.html)
 - [zero config](../blob/main/wwwroot/datePicker/zeroConfig.html)
+- [datePicker With Switch Button.html](../blob/main/wwwroot/datePicker/datepicker/datePickerWithSwitchButton.html.html)
 
 # Getting started
 
@@ -35,7 +34,6 @@ Add last version of BasisCore client library to your project
 ```javascript
 const host = {
   repositories: {
-    "bc.calendar": "/basiscore.calendar.component.js",
     "bc.datepicker": "/basiscore.datepicker.component.js"
   },
 };
@@ -47,21 +45,25 @@ Here's an example of basic usage of Calendar:
 
 ```html
 <Basis
-  core="component.bc.calendar"
+  core="component.bc.datepicker"
   run="atclient"
-  sourceid="db.form"
-  setting-object="mySetting"
-  rkey="3B5DF210-699A-4096-A65B-5F3F78C9B4DE"
+  name="db.datepicker"
 ></Basis>
 ```
 
-### options
+**congratulations**
+
+**Now you have a DatePicker Component**
+
+# additional settings
+### You can add additional settings for your DatePicker
+### Example of settings
+### .
 
 ```javascript
 <script>
     const mySetting = {
         dateProvider: "basisCalendar",
-        displayNote: true,
         culture: "fa",
         lid: 1
     }
@@ -72,10 +74,16 @@ Here's an example of basic usage of Calendar:
 
 ### Properties
 
-| Name           | Description                      | Default Value                                                           | Example values                                                            |
+| Name           | Description                      | Default Value                                                           | Values values                                                            |
 | -------------- | -------------------------------- | ----------------------------------------------------------------------- | ------------------------------------------------------------------------- |
-| from           | Calendar start date              | Date of the first day of current month                                  | 1400/2/3                                                                  |
-| to             | Calendar end date                | Date of the last day of current month                                   | 1400/2/31                                                                 |
-| rkey           | rkey for the logged user         | -                                                                       | 3B5DF210-699A-4096-A65B-5F3F78C9B4DE                                      |
-| sourceid       | The result of search form        | -                                                                       | db.form                                                                   |
-| setting-object | The options for calendar setting | `{dateProvider: "basisCalendar",displayNote: true,culture: fa",lid: 1}` | `{dateProvider: "persianCalendar",displayNote: true,culture: fa",lid: 2}` |
+| dateProvider           | Name of date provider              | basisCalendar                                   | basisCalendar / persianCalendar                                                                |
+| culture             | Culture of Datepicker                | fa                                    | fa / en                                                                |
+| lid           | language of DatePicker         | 1                                                                      | 1  / 2                                   |
+| todayButton       | Show Today Button for show  current month        | false                                                                       | false / true                                                                   |
+| yearsList | Show all years for user selection  |false | false / true |
+monthList | Show all months for user selection | false | false / true |
+rangeDates | Allow the user to select a range of dates  | false | false / true | 
+switchType  | show swtich button between  Jalali and Gregorian calendar | false | false / true|
+secondCulture | show 2 cultures in DatePicker | false  | false / true|
+theme | Use diffrent Themes | - | basic / ( add more themes ...  )|
+type | Show Datepicker with input or Show DatePicker in page load | load | load / click
